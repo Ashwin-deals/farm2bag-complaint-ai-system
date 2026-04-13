@@ -1,0 +1,118 @@
+My order was marked delivered but I didn't receive it.
+The app crashed when I tried to pay.
+I received spoiled vegetables.
+Money was deducted but order not placed.
+Delivery was very late.
+Wrong items were delivered.
+App is not opening.
+Refund not received yet.
+The delivery person handed my order to the wrong address.
+The packaging was torn and items were damaged.
+I cancelled my order but the refund hasn't been processed.
+Customer support is not responding to my complaint.
+The product I received was past its expiry date.
+Half my order was missing from the delivery bag.
+The app keeps logging me out automatically.
+The estimated delivery time changed multiple times and then never arrived.
+I received a completely different brand than what I ordered.
+The delivery person was rude and unprofessional.
+My account was charged but the order still shows as pending.
+I didn’t receive my order and also the payment was deducted
+Delivery agent asked for extra cash
+Problem with order
+Shipment never reached my doorstep
+I ordered 1 kg of apples but got only 500 grams.
+My coupon code was not applied even though it was valid.
+I was charged twice for the same order.
+The driver refused to deliver to my floor and left the food downstairs.
+I was billed but my cart still shows the items as unpurchased.
+The milk carton was leaking all over the rest of the groceries.
+Promo code XYZ50 was accepted but the final bill didn't reflect the discount.
+Every time I tap the checkout button, the app freezes completely.
+The delivery agent was marking it delivered while he was still 5 blocks away.
+I ordered a size M shirt but the tag clearly says XL.
+Cannot sign into my account, it keeps saying invalid password even after a reset.
+When I tried to use my refund credit, it said zero balance.
+The pizza box was completely crushed when the courier handed it to me.
+The app drains my battery insanely fast after the new update.
+My order is delayed by over three days and the tracking hasn't moved.
+The website keeps throwing a 500 internal server error.
+I specifically requested no onions and the entire sandwich is covered in them.
+The courier left the package in the rain instead of on the porch.
+I am missing 3 items from my order out of the 10 I purchased.
+I accidentally ordered twice because the app lagged and showed me an error.
+Customer support chat keeps disconnecting me after 2 minutes.
+The delivery boy didn't have change so I had to pay extra.
+The items smell weird and stale, totally unacceptable.
+My bank shows money was remitted but the app says payment pending.
+My delivory is late
+My logn is not working properly.
+The pasword I entered was rejected.
+Where is my reffund for the returned item?
+The chekout page is broken.
+I need suport to fix my account please.
+Pls help my crt is not showing the items properly.
+The courier threw the package over the fence and left.
+My account balance says zero but money was deducted from my bank.
+I tried to enter the discount code SUMMER20 but the app froze.
+The driver called me asking for directions and then marked the order cancelled.
+The shirt I received was torn at the collar.
+Your vegetables are always spoiled by the time they reach me.
+Whenever I click login, the app crashes to the home screen.
+The delivery time kept increasing from 10 mins to 45 mins.
+My payment went through twice but I only have one order confirmation.
+The pizza arrived completely cold and the crust was soggy.
+Please refund my money, the box was empty when I opened it.
+Stop charging my card! I cancelled my subscription last month.
+Customer support hasn't replied to my email for over a week.
+The milk carton was leaking and ruined everything else in my bag.
+I can't reset my password because I'm not getting the OTP SMS.
+I received half my order, the rest of the items are just missing.
+There is a bug in the cart page where it doesn't let me remove items.
+Delivery person couldn't find my address so he just left with my food.
+I ordered 2 kgs of onions but weighed it and it was only 1.2 kgs.
+This is the worst delivery experience I have ever had!
+The food was absolutely disgusting and completely cold.
+I am incredibly angry that my money was deducted but no order was placed!
+Your terrible app keeps crashing on the checkout page.
+It is totally unacceptable that my refund has not been processed.
+I am so frustrated with this broken service, fix my account now!
+The app won't let me update my delivery address.
+Images of the food are not loading on the menu page.
+Im stuck in a login loop, it keeps asking for my email.
+The search bar doesn't return any results when I type.
+Why does the app require location permissions just to browse?
+The screen goes completely blank when I try to open my order history.
+Face ID is not working for login anymore.
+My saved credit card details just disappeared from my profile.
+The app is super laggy and keeps freezing my phone.
+I tried paying with Apple Pay but it threw an unknown error.
+Why is there a hidden service fee added at the last step?
+My refund was supposed to go to my bank, not as store credit.
+Gift card balance dissapeared after the app crashed.
+I was charged a cancellation fee even though the restaurant cancelled my order.
+The system keeps saying my card is expired but it is brand new.
+I haven't received my invoice for the last three orders.
+You charged me for a premium subscription that I never signed up for!
+The map shows the driver going in the exact opposite direction.
+Delivery instructions were completely ignored by the rider.
+It says delivered but the photo provided is of someone else's front door.
+The rider refused to come up to my apartment and made me walk to the street.
+My ice cream was completely melted by the time it arrived.
+The driver left my food on the ground right next to a trash can.
+Tracking link expired before the food even got here.
+The delivery guy was blasting loud music and woke up my baby.
+The seal on the medicine bottle was already broken when I opened the package.
+I ordered the blue variant but received the black one instead.
+The description said pack of 3 but I only got 1.
+These bananas are completely black and squishy.
+The charger cable I bought doesn't even fit my phone.
+I paid extra for double cheese but there is barely any cheese on this pizza.
+The glass vase was shattered into a million pieces inside the box.
+I recieved meat in my order but I am strictly vegetarian.
+The automated bot doesn't understand my issue and won't transfer me to a human.
+I was promised a callback from a manager within 24 hours and it's been a week.
+Every time I call the helpline it just hangs up after one ring.
+I will never use this app again, completely ripped me off!
+Absolutely trash customer service, nobody is helping me!
+Driver yelled at me for not tipping enough, this is unacceptable.

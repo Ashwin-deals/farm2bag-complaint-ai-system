@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Complaint Classifier</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 2rem 0;
+        }
+
+        .card {
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-header {
+            background: #2c3e50;
+            color: white;
+            border-radius: 20px 20px 0 0 !important;
+            padding: 1.5rem;
+        }
+
+        .result-badge {
+            font-size: 0.9rem;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+        }
+
+        .confidence-high {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .btn-primary {
+            background: #2c3e50;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 40px;
+            font-weight: 600;
+        }
+
+        .btn-primary:hover {
+            background: #1a252f;
+        }
+
+        .placeholder-text {
+            color: #6c757d;
+            font-style: italic;
+        }
+
+        .history-item {
+            border-left: 4px solid #2c3e50;
+            background: #f8f9fa;
+            transition: all 0.2s;
+        }
+
+        .history-item:hover {
+            background: #e9ecef;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Input Card -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h3 class="mb-0"><i class="fas fa-robot me-2"></i>AI Complaint Classifier</h3>
+                        <p class="mb-0 mt-2 opacity-75">Enter a customer complaint to get instant AI routing & automated acknowledgement!</p>
+                    </div>
+                    <div class="card-body p-4">
+                        <form id="complaintForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="customerId" class="form-label fw-semibold">
+                                        <i class="fas fa-user me-1"></i>Customer ID <span
+                                            class="text-muted">(optional)</span>
+                                    </label>
+                                    <input type="text" class="form-control" id="customerId" placeholder="e.g., CUST-1234">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="customerEmail" class="form-label fw-semibold">
+                                        <i class="fas fa-envelope me-1"></i>Customer Email
+                                    </label>
+                                    <input type="email" class="form-control" id="customerEmail" placeholder="your@email.com" required>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="complaintText" class="form-label fw-semibold">
+                                    <i class="fas fa-comment-dots me-1"></i>Complaint Text
+                                </label>
+                                <textarea class="form-control" id="complaintText" rows="4"
+                                    placeholder="Please type your complaint here." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i class="fas fa-paper-plane me-2"></i>Analyze & Dispatch Email
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Result Display (hidden by default) -->
+                <div id="resultCard" class="card mb-4 d-none">
+                    <div class="card-header bg-success bg-gradient">
+                        <h4 class="mb-0"><i class="fas fa-check-circle me-2"></i>AI Decision</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="text-muted small text-uppercase fw-bold">Complaint</label>
+                                    <p id="displayComplaint" class="fs-6 fw-medium"></p>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-6">
+                                        <label class="text-muted small text-uppercase fw-bold">Ticket ID</label>
+                                        <p id="displayTicketId" class="fw-bold text-primary">—</p>
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="text-muted small text-uppercase fw-bold">Customer ID</label>
+                                        <p id="displayCustomerId" class="placeholder-text">—</p>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-12">
+                                        <label class="text-muted small text-uppercase fw-bold">Email Status</label>
+                                        <p><span id="displayEmailStatus" class="badge bg-info result-badge">—</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="text-muted small text-uppercase fw-bold">AI Summary</label>
+                                    <p id="displaySummary" class="fw-medium"></p>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="text-muted small text-uppercase fw-bold">Category</label>
+                                    <p><span id="displayCategory" class="badge bg-primary result-badge"></span></p>
+                                </div>
+                                <div class="row">
+                                    <div class="col-6">
+                                        <label class="text-muted small text-uppercase fw-bold">Confidence</label>
+                                        <p><span id="displayConfidence"
+                                                class="badge result-badge confidence-high"></span></p>
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="text-muted small text-uppercase fw-bold">Assigned To</label>
+                                        <p><span id="displayAssignedTo" class="badge bg-secondary result-badge"></span>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent History -->
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-history me-2"></i>Recent Complaints</h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <div id="historyList" class="list-group list-group-flush">
+                            {% if results %}
+                            {% for item in results[-5:]|reverse %}
+                            <div class="list-group-item history-item px-4 py-3">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        {% set complaint_text = item.get('complaint', item.get('summary', '')) %}
+                                        <p class="mb-1 fw-medium">"{{ complaint_text[:80] }}{% if complaint_text|length
+                                            > 80 %}...{% endif %}"</p>
+                                        <small class="text-muted">
+                                            <i class="fas fa-ticket-alt me-1"></i>{{ item.get('ticket_id', 'TCK-N/A') }}
+                                            <span class="mx-2">|</span>
+                                            <i class="far fa-clock me-1"></i>{{ item.get('timestamp', '—') }}
+                                        </small>
+                                    </div>
+                                    <div class="text-end">
+                                        <span class="badge bg-primary d-block mb-1">{{ item.get('category', 'OTHER') }}</span>
+                                        <span class="badge bg-light text-dark shadow-sm" style="font-size:0.75rem;"><i class="fas fa-envelope-open-text me-1"></i>{{ item.get('email_status', 'N/A') }}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                            {% else %}
+                            <div class="list-group-item text-center text-muted py-4">
+                                <i class="fas fa-inbox fa-2x mb-2"></i>
+                                <p class="mb-0">No complaints processed yet</p>
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Function to fetch and update the history list
+        async function refreshHistory() {
+            try {
+                const response = await fetch('/history');
+                const historyData = await response.json();
+                const historyContainer = document.getElementById('historyList');
+
+                if (historyData.length === 0) {
+                    historyContainer.innerHTML = `
+                    <div class="list-group-item text-center text-muted py-4">
+                        <i class="fas fa-inbox fa-2x mb-2"></i>
+                        <p class="mb-0">No complaints processed yet</p>
+                    </div>
+                `;
+                    return;
+                }
+
+                let html = '';
+                historyData.forEach(item => {
+                    const complaintText = item.complaint || item.summary || '';
+                    const truncated = complaintText.length > 80 ? complaintText.substring(0, 80) + '...' : complaintText;
+                    const timestamp = item.timestamp || '—';
+                    const category = item.category || 'OTHER';
+                    const ticketId = item.ticket_id || 'TCK-N/A';
+                    const emailStatus = item.email_status || 'N/A';
+
+                    html += `
+                    <div class="list-group-item history-item px-4 py-3">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <p class="mb-1 fw-medium">"${truncated}"</p>
+                                <small class="text-muted">
+                                    <i class="fas fa-ticket-alt me-1"></i>${ticketId}
+                                    <span class="mx-2">|</span>
+                                    <i class="far fa-clock me-1"></i>${timestamp}
+                                </small>
+                            </div>
+                            <div class="text-end">
+                                <span class="badge bg-primary d-block mb-1">${category}</span>
+                                <span class="badge bg-light text-dark shadow-sm" style="font-size:0.75rem;"><i class="fas fa-envelope-open-text me-1"></i>${emailStatus}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                });
+                historyContainer.innerHTML = html;
+            } catch (error) {
+                console.error('Failed to refresh history:', error);
+            }
+        }
+
+        document.getElementById('complaintForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const complaintText = document.getElementById('complaintText').value.trim();
+            const customerId = document.getElementById('customerId').value.trim();
+            const customerEmail = document.getElementById('customerEmail').value.trim();
+
+            if (!complaintText || !customerEmail) {
+                alert('Please ensure both Email and Complaint text fields are filled out fully.');
+                return;
+            }
+
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Firing Acknowledgement...';
+
+            try {
+                const response = await fetch('/predict', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        complaint: complaintText,
+                        customer_id: customerId,
+                        customer_email: customerEmail
+                    })
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    // Update result card
+                    document.getElementById('displayComplaint').textContent = data.complaint;
+                    document.getElementById('displayTicketId').textContent = data.ticket_id;
+                    document.getElementById('displayCustomerId').textContent = data.customer_id || '—';
+                    document.getElementById('displaySummary').textContent = data.summary;
+                    document.getElementById('displayCategory').textContent = data.category;
+                    
+                    const emailStatusSpan = document.getElementById('displayEmailStatus');
+                    emailStatusSpan.textContent = data.email_status;
+                    emailStatusSpan.className = `badge result-badge ${data.email_status === 'QUEUED' ? 'bg-info' : 'bg-secondary'}`;
+
+                    const confidence = (data.confidence * 100).toFixed(1) + '%';
+                    const confSpan = document.getElementById('displayConfidence');
+                    confSpan.textContent = confidence;
+                    confSpan.className = `badge result-badge ${data.confidence >= 0.7 ? 'confidence-high' : 'bg-warning'}`;
+
+                    document.getElementById('displayAssignedTo').textContent = data.assigned_to;
+                    document.getElementById('resultCard').classList.remove('d-none');
+
+                    // Refresh the history list WITHOUT reloading the page
+                    await refreshHistory();
+
+                    // Optional clear logic: keeping customer identity cached to accelerate further usage.
+                    document.getElementById('complaintText').value = '';
+                } else {
+                    alert('Error: ' + (data.error || 'Unknown server error'));
+                }
+            } catch (error) {
+                alert('Connection failure: ' + error.message);
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }
+        });
+    </script>
+</body>
+
+</html>

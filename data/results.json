@@ -1,0 +1,1184 @@
+[
+    {
+        "summary": "My order was marked delivered but I didn't receive it.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My order was marked delivered but I didn't receive it."
+    },
+    {
+        "summary": "The app crashed when I tried to pay.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The app crashed when I tried to pay."
+    },
+    {
+        "summary": "I received spoiled vegetables.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I received spoiled vegetables."
+    },
+    {
+        "summary": "Money was deducted but order not placed.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.95,
+        "sentiment": "NORMAL",
+        "corrected_text": "Money was deducted but order not placed."
+    },
+    {
+        "summary": "Delivery was very late.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Delivery was very late."
+    },
+    {
+        "summary": "Wrong items were delivered.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "Wrong items were delivered."
+    },
+    {
+        "summary": "App is not opening.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "App is not opening."
+    },
+    {
+        "summary": "Refund not received yet.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Refund not received yet."
+    },
+    {
+        "summary": "The delivery person handed my order to the wrong address.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The delivery person handed my order to the wrong address."
+    },
+    {
+        "summary": "The packaging was torn and items were damaged.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The packaging was torn and items were damaged."
+    },
+    {
+        "summary": "I cancelled my order but the refund hasn't been processed.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I cancelled my order but the refund hasn't been processed."
+    },
+    {
+        "summary": "Customer support is not responding to my complaint.",
+        "category": "SUPPORT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Customer support is not responding to my complaint."
+    },
+    {
+        "summary": "The product I received was past its expiry date.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The product I received was past its expiry date."
+    },
+    {
+        "summary": "Half my order was missing from the delivery bag.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Half my order was missing from the delivery bag."
+    },
+    {
+        "summary": "The app keeps logging me out automatically.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The app keeps logging me out automatically."
+    },
+    {
+        "summary": "The estimated delivery time changed multiple times and then ",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The estimated delivery time changed multiple times and then never arrived."
+    },
+    {
+        "summary": "I received a completely different brand than what I ordered.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I received a completely different brand than what I ordered."
+    },
+    {
+        "summary": "The delivery person was rude and unprofessional.",
+        "category": "DELIVERY",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "The delivery person was rude and unprofessional."
+    },
+    {
+        "summary": "My account was charged but the order still shows as pending.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My account was charged but the order still shows as pending."
+    },
+    {
+        "summary": "I didn\u2019t receive my order and also the payment was deducted",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I didn\u2019t receive my order and also the payment was deducted"
+    },
+    {
+        "summary": "Delivery agent asked for extra cash",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Delivery agent asked for extra cash"
+    },
+    {
+        "summary": "Problem with order",
+        "category": "OTHER",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Problem with order"
+    },
+    {
+        "summary": "Shipment never reached my doorstep",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Shipment never reached my doorstep"
+    },
+    {
+        "summary": "I ordered 1 kg of apples but got only 500 grams.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I ordered 1 kg of apples but got only 500 grams."
+    },
+    {
+        "summary": "My coupon code was not applied even though it was valid.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My coupon code was not applied even though it was valid."
+    },
+    {
+        "summary": "I was charged twice for the same order.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I was charged twice for the same order."
+    },
+    {
+        "summary": "The driver refused to deliver to my floor and left the food ",
+        "category": "DELIVERY",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "The driver refused to deliver to my floor and left the food downstairs."
+    },
+    {
+        "summary": "I was billed but my cart still shows the items as unpurchase",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I was billed but my cart still shows the items as unpurchased."
+    },
+    {
+        "summary": "The milk carton was leaking all over the rest of the groceri",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The milk carton was leaking all over the rest of the groceries."
+    },
+    {
+        "summary": "Promo code XYZ50 was accepted but the final bill didn't refl",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Promo code XYZ50 was accepted but the final bill didn't reflect the discount."
+    },
+    {
+        "summary": "Every time I tap the checkout button, the app freezes comple",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Every time I tap the checkout button, the app freezes completely."
+    },
+    {
+        "summary": "The delivery agent was marking it delivered while he was sti",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The delivery agent was marking it delivered while he was still 5 blocks away."
+    },
+    {
+        "summary": "I ordered a size M shirt but the tag clearly says XL.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I ordered a size M shirt but the tag clearly says XL."
+    },
+    {
+        "summary": "Cannot sign into my account, it keeps saying invalid passwor",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Cannot sign into my account, it keeps saying invalid password even after a reset."
+    },
+    {
+        "summary": "When I tried to use my refund credit, it said zero balance.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "When I tried to use my refund credit, it said zero balance."
+    },
+    {
+        "summary": "The pizza box was completely crushed when the courier handed",
+        "category": "DELIVERY & PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The pizza box was completely crushed when the courier handed it to me."
+    },
+    {
+        "summary": "The app drains my battery insanely fast after the new update",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The app drains my battery insanely fast after the new update."
+    },
+    {
+        "summary": "My order is delayed by over three days and the tracking hasn",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My order is delayed by over three days and the tracking hasn't moved."
+    },
+    {
+        "summary": "The website keeps throwing a 500 internal server error.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The website keeps throwing a 500 internal server error."
+    },
+    {
+        "summary": "I specifically requested no onions and the entire sandwich i",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I specifically requested no onions and the entire sandwich is covered in them."
+    },
+    {
+        "summary": "The courier left the package in the rain instead of on the p",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The courier left the package in the rain instead of on the porch."
+    },
+    {
+        "summary": "I am missing 3 items from my order out of the 10 I purchased",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I am missing 3 items from my order out of the 10 I purchased."
+    },
+    {
+        "summary": "I accidentally ordered twice because the app lagged and show",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I accidentally ordered twice because the app lagged and showed me an error."
+    },
+    {
+        "summary": "Customer support chat keeps disconnecting me after 2 minutes",
+        "category": "SUPPORT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Customer support chat keeps disconnecting me after 2 minutes."
+    },
+    {
+        "summary": "The delivery boy didn't have change so I had to pay extra.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The delivery boy didn't have change so I had to pay extra."
+    },
+    {
+        "summary": "The items smell weird and stale, totally unacceptable.",
+        "category": "PRODUCT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "The items smell weird and stale, totally unacceptable."
+    },
+    {
+        "summary": "My bank shows money was remitted but the app says payment pe",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My bank shows money was remitted but the app says payment pending."
+    },
+    {
+        "summary": "My delivory is late",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My delivory is late"
+    },
+    {
+        "summary": "My logn is not working properly.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "My logn is not working properly."
+    },
+    {
+        "summary": "The password I entered was rejected.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The password I entered was rejected."
+    },
+    {
+        "summary": "Where is my refund for the returned item?",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Where is my refund for the returned item?"
+    },
+    {
+        "summary": "The checkout page is broken.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The checkout page is broken."
+    },
+    {
+        "summary": "I need support to fix my account please.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I need support to fix my account please."
+    },
+    {
+        "summary": "Pls help my crt is not showing the items properly.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.96,
+        "sentiment": "NORMAL",
+        "corrected_text": "Pls help my crt is not showing the items properly."
+    },
+    {
+        "summary": "The courier threw the package over the fence and left.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The courier threw the package over the fence and left."
+    },
+    {
+        "summary": "My account balance says zero but money was deducted from my ",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My account balance says zero but money was deducted from my bank."
+    },
+    {
+        "summary": "I tried to enter the discount code SUMMER20 but the app froz",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I tried to enter the discount code SUMMER20 but the app froze."
+    },
+    {
+        "summary": "The driver called me asking for directions and then marked t",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The driver called me asking for directions and then marked the order cancelled."
+    },
+    {
+        "summary": "The shirt I received was torn at the collar.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.96,
+        "sentiment": "NORMAL",
+        "corrected_text": "The shirt I received was torn at the collar."
+    },
+    {
+        "summary": "Your vegetables are always spoiled by the time they reach me",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Your vegetables are always spoiled by the time they reach me."
+    },
+    {
+        "summary": "Whenever I click login, the app crashes to the home screen.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Whenever I click login, the app crashes to the home screen."
+    },
+    {
+        "summary": "The delivery time kept increasing from 10 mins to 45 mins.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The delivery time kept increasing from 10 mins to 45 mins."
+    },
+    {
+        "summary": "My payment went through twice but I only have one order conf",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My payment went through twice but I only have one order confirmation."
+    },
+    {
+        "summary": "The pizza arrived completely cold and the crust was soggy.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The pizza arrived completely cold and the crust was soggy."
+    },
+    {
+        "summary": "Please refund my money, the box was empty when I opened it.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Please refund my money, the box was empty when I opened it."
+    },
+    {
+        "summary": "Stop charging my card! I cancelled my subscription last mont",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Stop charging my card! I cancelled my subscription last month."
+    },
+    {
+        "summary": "Customer support hasn't replied to my email for over a week.",
+        "category": "SUPPORT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Customer support hasn't replied to my email for over a week."
+    },
+    {
+        "summary": "The milk carton was leaking and ruined everything else in my",
+        "category": "PRODUCT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "The milk carton was leaking and ruined everything else in my bag."
+    },
+    {
+        "summary": "I can't reset my password because I'm not getting the OTP SM",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I can't reset my password because I'm not getting the OTP SMS."
+    },
+    {
+        "summary": "I received half my order, the rest of the items are just mis",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I received half my order, the rest of the items are just missing."
+    },
+    {
+        "summary": "There is a bug in the cart page where it doesn't let me remo",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "There is a bug in the cart page where it doesn't let me remove items."
+    },
+    {
+        "summary": "Delivery person couldn't find my address so he just left wit",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Delivery person couldn't find my address so he just left with my food."
+    },
+    {
+        "summary": "I ordered 2 kgs of onions but weighed it and it was only 1.2",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I ordered 2 kgs of onions but weighed it and it was only 1.2 kgs."
+    },
+    {
+        "summary": "This is the worst delivery experience I have ever had!",
+        "category": "DELIVERY",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "This is the worst delivery experience I have ever had!"
+    },
+    {
+        "summary": "The food was absolutely disgusting and completely cold.",
+        "category": "PRODUCT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "The food was absolutely disgusting and completely cold."
+    },
+    {
+        "summary": "I am incredibly angry that my money was deducted but no orde",
+        "category": "PRODUCT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.94,
+        "sentiment": "ANGRY",
+        "corrected_text": "I am incredibly angry that my money was deducted but no order was placed!"
+    },
+    {
+        "summary": "Your terrible app keeps crashing on the checkout page.",
+        "category": "TECHNICAL",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Your terrible app keeps crashing on the checkout page."
+    },
+    {
+        "summary": "It is totally unacceptable that my refund has not been proce",
+        "category": "PAYMENT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "It is totally unacceptable that my refund has not been processed."
+    },
+    {
+        "summary": "I am so frustrated with this broken service, fix my account ",
+        "category": "TECHNICAL",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "I am so frustrated with this broken service, fix my account now!"
+    },
+    {
+        "summary": "The app won't let me update my delivery address.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The app won't let me update my delivery address."
+    },
+    {
+        "summary": "Images of the food are not loading on the menu page.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Images of the food are not loading on the menu page."
+    },
+    {
+        "summary": "Im stuck in a login loop, it keeps asking for my email.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Im stuck in a login loop, it keeps asking for my email."
+    },
+    {
+        "summary": "The search bar doesn't return any results when I type.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The search bar doesn't return any results when I type."
+    },
+    {
+        "summary": "Why does the app require location permissions just to browse",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "Why does the app require location permissions just to browse?"
+    },
+    {
+        "summary": "The screen goes completely blank when I try to open my order",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "The screen goes completely blank when I try to open my order history."
+    },
+    {
+        "summary": "Face ID is not working for login anymore.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Face ID is not working for login anymore."
+    },
+    {
+        "summary": "My saved credit card details just disappeared from my profil",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My saved credit card details just disappeared from my profile."
+    },
+    {
+        "summary": "The app is super laggy and keeps freezing my phone.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.98,
+        "sentiment": "NORMAL",
+        "corrected_text": "The app is super laggy and keeps freezing my phone."
+    },
+    {
+        "summary": "I tried paying with Apple Pay but it threw an unknown error.",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I tried paying with Apple Pay but it threw an unknown error."
+    },
+    {
+        "summary": "Why is there a hidden service fee added at the last step?",
+        "category": "SUPPORT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Why is there a hidden service fee added at the last step?"
+    },
+    {
+        "summary": "My refund was supposed to go to my bank, not as store credit",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "My refund was supposed to go to my bank, not as store credit."
+    },
+    {
+        "summary": "Gift card balance dissapeared after the app crashed.",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Gift card balance dissapeared after the app crashed."
+    },
+    {
+        "summary": "I was charged a cancellation fee even though the restaurant ",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I was charged a cancellation fee even though the restaurant cancelled my order."
+    },
+    {
+        "summary": "The system keeps saying my card is expired but it is brand n",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The system keeps saying my card is expired but it is brand new."
+    },
+    {
+        "summary": "I haven't received my invoice for the last three order.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.93,
+        "sentiment": "NORMAL",
+        "corrected_text": "I haven't received my invoice for the last three order."
+    },
+    {
+        "summary": "You charged me for a premium subscription that I never signe",
+        "category": "PAYMENT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "You charged me for a premium subscription that I never signed up for!"
+    },
+    {
+        "summary": "The map shows the driver going in the exact opposite directi",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The map shows the driver going in the exact opposite direction."
+    },
+    {
+        "summary": "Delivery instructions were completely ignored by the rider.",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Delivery instructions were completely ignored by the rider."
+    },
+    {
+        "summary": "It says delivered but the photo provided is of someone else'",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "It says delivered but the photo provided is of someone else's front door."
+    },
+    {
+        "summary": "The rider refused to come up to my apartment and made me wal",
+        "category": "DELIVERY",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "The rider refused to come up to my apartment and made me walk to the street."
+    },
+    {
+        "summary": "My ice cream was completely melted by the time it arrived.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "My ice cream was completely melted by the time it arrived."
+    },
+    {
+        "summary": "The driver left my food on the ground right next to a trash ",
+        "category": "DELIVERY",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "The driver left my food on the ground right next to a trash can."
+    },
+    {
+        "summary": "Tracking link expired before the food even got here.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Tracking link expired before the food even got here."
+    },
+    {
+        "summary": "The delivery guy was blasting loud music and woke up my baby",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The delivery guy was blasting loud music and woke up my baby."
+    },
+    {
+        "summary": "The seal on the medicine bottle was already broken when I op",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The seal on the medicine bottle was already broken when I opened the package."
+    },
+    {
+        "summary": "I ordered the blue variant but received the black one instea",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "I ordered the blue variant but received the black one instead."
+    },
+    {
+        "summary": "The description said pack of 3 but I only got 1.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "The description said pack of 3 but I only got 1."
+    },
+    {
+        "summary": "These bananas are completely black and squishy.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "These bananas are completely black and squishy."
+    },
+    {
+        "summary": "The charger cable I bought doesn't even fit my phone.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The charger cable I bought doesn't even fit my phone."
+    },
+    {
+        "summary": "I paid extra for double cheese but there is barely any chees",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I paid extra for double cheese but there is barely any cheese on this pizza."
+    },
+    {
+        "summary": "The glass vase was shattered into a million pieces inside th",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "The glass vase was shattered into a million pieces inside the box."
+    },
+    {
+        "summary": "I recieved meat in my order but I am strictly vegetarian.",
+        "category": "PRODUCT",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.96,
+        "sentiment": "NORMAL",
+        "corrected_text": "I recieved meat in my order but I am strictly vegetarian."
+    },
+    {
+        "summary": "The automated bot doesn't understand my issue and won't tran",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.97,
+        "sentiment": "NORMAL",
+        "corrected_text": "The automated bot doesn't understand my issue and won't transfer me to a human."
+    },
+    {
+        "summary": "I was promised a callback from a manager within 24 hours and",
+        "category": "SUPPORT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "I was promised a callback from a manager within 24 hours and it's been a week."
+    },
+    {
+        "summary": "Every time I call the helpline it just hangs up after one ri",
+        "category": "SUPPORT",
+        "priority": "NORMAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Every time I call the helpline it just hangs up after one ring."
+    },
+    {
+        "summary": "I will never use this app again, completely ripped me off!",
+        "category": "TECHNICAL",
+        "priority": "NORMAL",
+        "assigned_to": "DEVELOPERS",
+        "confidence": 0.98,
+        "sentiment": "NORMAL",
+        "corrected_text": "I will never use this app again, completely ripped me off!"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me!",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me!"
+    },
+    {
+        "summary": "Driver yelled at me for not tipping enough, this is unaccept",
+        "category": "DELIVERY",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Driver yelled at me for not tipping enough, this is unacceptable."
+    },
+    {
+        "summary": "Driver yelled at me for not tipping enough, this is unaccept",
+        "category": "DELIVERY",
+        "priority": "NORMAL",
+        "assigned_to": "HUB",
+        "confidence": 0.9,
+        "sentiment": "NORMAL",
+        "corrected_text": "Driver yelled at me for not tipping enough, this is unaccept",
+        "ticket_id": "TCK-195E2D91",
+        "complaint": "Driver yelled at me for not tipping enough, this is unaccept",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin11evr@gmail.com",
+        "email_status": "FAILED",
+        "timestamp": "2026-04-13 12:04:02"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me!",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me!",
+        "ticket_id": "TCK-C5905435",
+        "complaint": "Absolutely trash customer service, nobody is helping me!",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin111evr@gmail.com",
+        "email_status": "FAILED",
+        "timestamp": "2026-04-13 12:07:39"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me!",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me!",
+        "ticket_id": "TCK-08A15F88",
+        "complaint": "Absolutely trash customer service, nobody is helping me!",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin111evr@gmail.com",
+        "email_status": "SENT",
+        "timestamp": "2026-04-13 12:13:09"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me!",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me!",
+        "ticket_id": "TCK-2A95564F",
+        "complaint": "Absolutely trash customer service, nobody is helping me!",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin111evr@gmail.com",
+        "email_status": "SENT",
+        "timestamp": "2026-04-13 12:15:02"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me!",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me!",
+        "ticket_id": "TCK-3733C1CF",
+        "complaint": "Absolutely trash customer service, nobody is helping me!",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin111evr@gmail.com",
+        "email_status": "SENT",
+        "timestamp": "2026-04-13 12:16:34"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me!",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me!",
+        "ticket_id": "TCK-B2DD1081",
+        "complaint": "Absolutely trash customer service, nobody is helping me!",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin111evr@gmail.com",
+        "email_status": "SENT",
+        "timestamp": "2026-04-13 12:19:22"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me",
+        "ticket_id": "TCK-452C84F0",
+        "complaint": "Absolutely trash customer service, nobody is helping me",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin11evr@gmail.com",
+        "email_status": "SENT",
+        "timestamp": "2026-04-13 14:07:14"
+    },
+    {
+        "summary": "Absolutely trash customer service, nobody is helping me",
+        "category": "SUPPORT",
+        "priority": "CRITICAL",
+        "assigned_to": "RM",
+        "confidence": 0.9,
+        "sentiment": "ANGRY",
+        "corrected_text": "Absolutely trash customer service, nobody is helping me",
+        "ticket_id": "TCK-5CA071AC",
+        "complaint": "Absolutely trash customer service, nobody is helping me",
+        "customer_id": "\u2014",
+        "customer_email": "ashwin111evr@gmail.com",
+        "email_status": "SENT",
+        "timestamp": "2026-04-13 14:18:41"
+    }
+]
